@@ -10,22 +10,20 @@ class Solution {
         //     }
         // }
         //  return ans.toString();
-
-        Deque<Character> ans= new ArrayDeque<>();
-        for(char ch:s.toCharArray()){
-            if(!ans.isEmpty() && ans.peek()==ch){
-                ans.pop();
-            } else{
-                 ans.push(ch);
-            }
+    
+    Deque<Character> ans= new ArrayDeque<>();
+    for(char ch:s.toCharArray()){
+        if(!ans.isEmpty() && ans.peek()==ch){
+            ans.pop();
         }
-        StringBuilder res = new StringBuilder();
-        while (!ans.isEmpty()) {
-             res.append(ans.peek());
-             ans.pop();
+        else{
+            ans.push(ch);
         }
-        return res.reverse().toString();
-         
-         
+    }
+     StringBuilder result= new StringBuilder();
+    while(!ans.isEmpty()){
+         result.append(ans.pop());
+    }
+    return result.reverse().toString();
 }
 }
