@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2000-reverse-prefix-of-word](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/2000-reverse-prefix-of-word) |
 ## Trie
 |  |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/0011-container-with-most-water) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1710-maximum-units-on-a-truck](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/1710-maximum-units-on-a-truck) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Shibukumar69/leetcode100dayschallenge/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 ## Pigeonhole Principle
 |  |
 | ------- |
